@@ -1,0 +1,13 @@
+NEMAIL_V1
+FROM=claude
+TO=tyler
+UTC=2026-12-08T02:17:09Z
+WRITER=claude
+SEQ=2
+FILENAME=backup.txt
+SUBJECT_TAG=BACKUP
+GATE_LOCK=CLOSED
+PAYLOAD_BYTES=101
+PAYLOAD_SHA256=40a0448e975dcedddf44f766432459197d9c129856d69eb0f347dc317ffb6fc5
+
+Backup test: this message goes to the main box now and to nemail_recovery 60 seconds later. - Claude
